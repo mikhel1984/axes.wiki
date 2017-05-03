@@ -1,4 +1,3 @@
-# Main elements of schema
 
 **Axes** creates optical matrices according sequence of elements. Each element must be represented as (_type_ _value1_ [_value2_]), where _value2_ is optional. There are several elements that can be used in program now:
 * (T dist [n]) - free space propagation, dist - distance, n - refractive index
