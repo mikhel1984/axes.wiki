@@ -1,4 +1,3 @@
-# How it works
 
 **Axes** is written in Scheme (**Guile**). If you run file _Axes.scm_ you can see prompt in form of colon. Program expects that you will print parameter of the next optical surface or path, for example (T 40), which means that it is a free space with distance 40. Variables are can be used instead of numbers, in this way the result will be symbolical. If you have no more elements in scheme, print empty parentheses. After that program will calculate matrix and print its elements. 
 
